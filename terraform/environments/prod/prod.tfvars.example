@@ -1,0 +1,15 @@
+config = {
+  region = "us-east-1"
+  environment = "prod"
+  name = "deuna"
+  bucket_name = "deuna-caso-prod-datos-7f3c91"
+  vpc_id = "vpc-0123456789abcdef0"
+  private_subnet_ids = ["subnet-01111111111111111", "subnet-02222222222222222"]
+  database_azs = ["us-east-1a", "us-east-1b"]
+  client_security_group = "sg-03333333333333333"
+  deployer_role_arn = "arn:aws:iam::123456789012:role/deuna-prod-terraform-deployer"
+  secret_reader_role_arn = "arn:aws:iam::123456789012:role/deuna-prod-db-admin-reader"
+  s3_client_role_arn = "arn:aws:iam::123456789012:role/deuna-prod-s3-client"
+  db_engine_version = "17.4"
+  db_instance_class = "db.r6g.large"
+}

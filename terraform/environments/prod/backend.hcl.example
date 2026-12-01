@@ -1,0 +1,5 @@
+bucket = "deuna-caso-prod-estado-7f3c91"
+key = "deuna/prod/datos-seguros/terraform.tfstate"
+region = "us-east-1"
+encrypt = true
+use_lockfile = true
